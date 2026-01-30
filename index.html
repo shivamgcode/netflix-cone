@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mamaearth Clone</title>
+  <style>
+
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ===== TOP OFFER BAR ===== */
+    .top-bar {
+      background: #f44336;
+      color: white;
+      text-align: center;
+      padding: 8px;
+      font-size: 14px;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      border-bottom: 1px solid #ddd;
+      background: white;
+    }
+
+    .header-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 40px;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #00a0e3;
+    }
+
+    /* ===== SEARCH BAR ===== */
+    .search-box {
+      flex: 1;
+      margin: 0 40px;
+      display: flex;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-right: none;
+      outline: none;
+    }
+
+    .search-box button {
+      background: #00a0e3;
+      color: white;
+      border: none;
+      padding: 0 20px;
+      cursor: pointer;
+    }
+
+    /* ===== ICONS ===== */
+    .icons {
+      display: flex;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px;
+      font-size: 14px;
+      border-top: 1px solid #eee;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px;
+      background: linear-gradient(to right, #f6ffdc, #eaffb7);
+    }
+
+    .hero-text {
+      max-width: 45%;
+    }
+
+    .hero-text h1 {
+      font-size: 42px;
+      color: #5a3a1a;
+    }
+
+    .hero-text h1 span {
+      color: #6bbd00;
+    }
+
+    .hero-text p {
+      margin: 20px 0;
+      font-size: 18px;
+    }
+
+    .hero-text button {
+      background: #6bbd00;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .hero-products img {
+      height: 280px;
+      margin-left: 15px;
+    }
+
+    /* ===== BEST SELLERS ===== */
+    .best-sellers {
+      padding: 50px;
+    }
+
+    .best-sellers h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .best-sellers p {
+      max-width: 700px;
+      color: #555;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- TOP OFFER -->
+  <div class="top-bar">
+    Asia's 1st Brand with MADE SAFE Certified Products | Get 2 Full Sized Products FREE
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-container">
+
+      <div class="logo">mamaearth</div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search for Face Wash">
+        <button>Search</button>
+      </div>
+
+      <div class="icons">
+        <div>🛒 Cart</div>
+        <div>👤 Login</div>
+      </div>
+
+    </div>
+
+    <!-- NAV -->
+    <nav>
+      <a href="#">HOME</a>
+      <a href="#">FACE</a>
+      <a href="#">HAIR</a>
+      <a href="#">MAKEUP</a>
+      <a href="#">BODY</a>
+      <a href="#">BABY</a>
+      <a href="#">BLOG</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-text">
+      <h1>Splash Of <span>Freshness</span></h1>
+      <p>Face Washes for Every Need</p>
+      <button>SHOP NOW</button>
+    </div>
+
+    <div class="hero-products">
+      <img src="https://i.imgur.com/0bX9J1R.png">
+      <img src="https://i.imgur.com/0bX9J1R.png">
+      <img src="https://i.imgur.com/0bX9J1R.png">
+    </div>
+
+  </section>
+
+  <!-- BEST SELLERS -->
+  <section class="best-sellers">
+    <h2>Best Sellers</h2>
+    <p>
+      Explore best-selling safe, natural, and 100% toxin-free baby and beauty products from Mamaearth.
+    </p>
+  </section>
+
+</body>
+</html>
